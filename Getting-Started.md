@@ -1,48 +1,62 @@
-# DSBG-Shuffle (Streamlit)
+# Getting Started
 
-[Getting Started](Getting-Started) · [Modes](Modes) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Modes](Modes) · [Troubleshooting](Troubleshooting)
 
-DSBG-Shuffle is a Streamlit companion app for **Dark Souls: The Board Game**.
-It's designed for either prep before playing (generate and save encounters, custom event decks, character builder) or for play at the table (encounter play helper, manage campaign progress, run bosses, and handle event decks).
+There are a few ways you can access DSBG-Shuffle.
+* Streamlit Cloud: https://dsbg-shuffle.streamlit.app/
+  * Settings and saved items (e.g. encounters, campaigns, character builds, etc.) are saved to a hosted database and is based on your device and browser.
+* A Streamlit website that runs on your machine (or a Docker container). Once it’s running, you’ll use it from a browser.
+  * Settings and saved items are saved to JSON files on your machine/container. Any device that accesses the app in this way will use the same settings.
 
-## Quick links
+## Local Option A: Run locally (Python)
 
-- [Getting Started](Getting-Started)
-- [Modes Overview](Modes)
-- [Encounter Mode](Encounter-Mode)
-- [Campaign Mode](Campaign-Mode)
-- [Boss Mode](Boss-Mode)
-- [Event Mode](Event-Mode)
-- [Character Mode](Character-Mode)
-- [Behavior Card Viewer](Behavior-Card-Viewer)
-- [Troubleshooting](Troubleshooting)
+**Prereqs**
+- Python 3.11+ recommended
 
-## Local/LAN first-time setup (the 60-second version)
+**From the repository root:**
 
-1. Start the app (see [Getting Started](Getting-Started)).
-2. Open the **sidebar** and pick your **Expansions**.
-3. In the sidebar, pick up to **4 characters** in **Party**.
-4. Choose a **Mode** (Encounter / Campaign / Boss / Event / Character / Behavior Card Viewer).
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-## Sidebar settings you'll use most
+Open: http://localhost:8501
 
-- **Expansions**: controls what content is available in every mode.
-- **Party**: choose your characters (some modes require at least 1 selected).
-- **New Game+**: set NG+ level (affects enemy/invader/boss behavior cards).
-- **Enemy Selection**: optionally enable/disable specific enemies.
-- **UI options**: card width + compact layout (helpful for phones/tablets).
+Important: the app uses relative paths and expects to run from the **repository root**.
 
-Tip: the sidebar uses a "draft then Save" workflow. If you change a bunch of settings, click **Save** in the sidebar to persist them.
+## Local Option B: Run with Docker
 
-## Which mode should I use?
+Docker runs Streamlit on port **8501** and persists your `data/` in a named Docker volume.
 
-- Use **Encounter Mode** to pick/shuffle an encounter and run it with timers, behavior cards, and optional attached events.
-- Use **Campaign Mode** to generate a campaign and then play through its encounters.
-- Use **Boss Mode** to run any boss fight (with behavior deck controls and trackers).
-- Use **Event Mode** to build your event deck and look up event cards.
-- Use **Character Mode** to plan builds, compare loadouts, and save builds.
-- Use **Behavior Card Viewer** when you just want to browse behavior cards.
+```bash
+docker compose up --build
+```
+
+Open:
+- http://localhost:8501 (same machine)
+- http://server-ip:8501 (other devices on your LAN)
+
+### Reset Docker saved data
+
+If you want a clean slate (this removes saved settings/campaigns/encounters stored under `data/`):
+
+```bash
+docker compose down
+docker volume rm dsbg-shuffle-streamlit_dsbg_data
+```
+
+### Windows LAN note
+
+If other devices can’t connect, allow inbound TCP **8501** in Windows Defender Firewall.
+
+## First run checklist
+
+1. Open the sidebar.
+2. Enable your **Expansions**.
+3. Pick your **Party** (some modes require at least 1 character selected).
+4. Pick a **Mode**.
+5. Adjust UI options (card width / compact layout) if needed, then click **Save** in the sidebar.
 
 ---
 
-Start here: [Getting Started](Getting-Started)
+Next: [Modes Overview](Modes)
