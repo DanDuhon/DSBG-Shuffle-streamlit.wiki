@@ -11,6 +11,9 @@ Campaign Mode is for generating/loading a campaign and then stepping through it.
 
 ## Tabs
 
+Campaign Mode has four tabs: **Setup**, **Manage Campaign**, **Play Encounter**, and
+**Boss Fight**.
+
 ### Setup
 
 Use Setup to:
@@ -25,12 +28,22 @@ This is where you actually run encounters for your campaign.
 Common actions you’ll see here:
 - Move to the next encounter node.
 - Draw and apply campaign events (rendezvous / consumable / immediate events, depending on the deck).
+- Add invaders to the current encounter.
 - Launch the fight view (Campaign Mode uses the same encounter play helpers under the hood, so it should feel familiar if you use Encounter Mode).
+
+### Boss Fight
+
+Your Boss Mode view for the campaign, without leaving Campaign Mode. When the party is
+standing on a boss node, this tab picks that boss up automatically and gives you the
+usual boss controls: **Draw**, **Heat-Up**, the health tracker, the data card, and the
+current behavior card.
+
+If you’re not on a boss node, the tab says so and there’s nothing to run.
 
 ### Manage Campaign
 
 Use this tab for campaign administration:
-- Track souls and other campaign resources.
+- Track souls and sparks (V1 campaigns start with a default soul count).
 - Inspect or modify the current node.
 - Handle save/load or mid-campaign adjustments exposed by the UI.
 

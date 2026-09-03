@@ -1,17 +1,20 @@
 # Getting Started
 
-[Home](Home) · [Modes](Modes) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Modes](Modes) · [Accounts & Saving](Accounts-and-Saving) · [Troubleshooting](Troubleshooting)
 
 There are a few ways you can access DSBG-Shuffle.
 * Streamlit Cloud: https://dsbg-shuffle.streamlit.app/
-  * Settings and saved items (e.g. encounters, campaigns, character builds, etc.) are saved to a hosted database and is based on your device and browser.
+  * Settings and saved items (e.g. encounters, campaigns, character builds, etc.) are saved to a hosted database, tied to **your account** — log in from any browser or device and they follow you. Logged out, nothing is saved. See [Accounts & Saving](Accounts-and-Saving).
 * A Streamlit website that runs on your machine (or a Docker container). Once it’s running, you’ll use it from a browser.
-  * Settings and saved items are saved to JSON files on your machine/container. Any device that accesses the app in this way will use the same settings.
+  * There is no login. Settings and saved items are saved to JSON files on your machine/container, so any device that accesses the app this way shares the same settings.
 
 ## Local Option A: Run locally (Python)
 
 **Prereqs**
-- Python 3.11+ recommended
+- **Python 3.14** (see `.python-version`)
+
+`requirements.txt` is fully pinned for CPython 3.14; older interpreters will fail to
+install it.
 
 **From the repository root:**
 
@@ -56,6 +59,7 @@ If other devices can’t connect, allow inbound TCP **8501** in Windows Defender
 3. Pick your **Party** (some modes require at least 1 character selected).
 4. Pick a **Mode**.
 5. Adjust UI options (card width / compact layout) if needed, then click **Save** in the sidebar.
+6. On the cloud site, log in first if you want any of it saved ([Accounts & Saving](Accounts-and-Saving)).
 
 ---
 

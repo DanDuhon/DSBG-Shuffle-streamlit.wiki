@@ -22,7 +22,11 @@ Character Mode is a character build tool: pick a class + stat tiers, choose item
 
 ### Build
 
-- Review the resulting build.
+- Review the resulting build: stat totals, defenses, and the effects your selected
+  items contribute.
+- **Defense Simulator**: set an **incoming damage** value and a **dodge difficulty**,
+  and the tab reports your dodge chance plus expected damage taken against both
+  physical (block) and magic (resist) defense.
 
 ### Compare
 

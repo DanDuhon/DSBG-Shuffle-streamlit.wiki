@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Modes Overview](Modes)
+- [Accounts & Saving](Accounts-and-Saving)
 
 **Modes**
 - [Encounter Mode](Encounter-Mode)

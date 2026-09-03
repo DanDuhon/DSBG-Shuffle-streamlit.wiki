@@ -1,6 +1,6 @@
 # DSBG-Shuffle (Streamlit)
 
-[Getting Started](Getting-Started) · [Modes](Modes) · [Troubleshooting](Troubleshooting)
+[Getting Started](Getting-Started) · [Modes](Modes) · [Accounts & Saving](Accounts-and-Saving) · [Troubleshooting](Troubleshooting)
 
 DSBG-Shuffle is a Streamlit companion app for **Dark Souls: The Board Game**.
 It's designed for either prep before playing (generate and save encounters, custom event decks, character builder) or for play at the table (encounter play helper, manage campaign progress, run bosses, and handle event decks).
@@ -9,6 +9,7 @@ It's designed for either prep before playing (generate and save encounters, cust
 
 - [Getting Started](Getting-Started)
 - [Modes Overview](Modes)
+- [Accounts & Saving](Accounts-and-Saving)
 - [Encounter Mode](Encounter-Mode)
 - [Campaign Mode](Campaign-Mode)
 - [Boss Mode](Boss-Mode)
@@ -31,6 +32,10 @@ It's designed for either prep before playing (generate and save encounters, cust
 - **New Game+**: set NG+ level (affects enemy/invader/boss behavior cards).
 - **Enemy Selection**: optionally enable/disable specific enemies.
 - **UI options**: card width + compact layout (helpful for phones/tablets).
+
+On the [cloud site](https://dsbg-shuffle.streamlit.app/), saving any of this requires an
+account — see [Accounts & Saving](Accounts-and-Saving). Self-hosted runs save to disk
+with no login.
 
 Tip: the sidebar uses a "draft then Save" workflow. If you change a bunch of settings, click **Save** in the sidebar to persist them.
 

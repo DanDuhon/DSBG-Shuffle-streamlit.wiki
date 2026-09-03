@@ -1,6 +1,6 @@
 # Modes Overview
 
-[Home](Home) · [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Getting Started](Getting-Started) · [Accounts & Saving](Accounts-and-Saving) · [Troubleshooting](Troubleshooting)
 
 The sidebar’s **Mode** selector switches between the app’s modules. Most modes depend on your sidebar choices (especially **Expansions** and **Party**).
 
